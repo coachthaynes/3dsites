@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Clay County Basketball Academy</title>
-<meta name="description" content="Clay County Basketball Academy is a seasonal skills program for elementary and middle school players in Clay County, Florida. Sign up to get notified when the next season opens.">
+<title>Clay County Basketball Academy, Tryouts Saturday February 6</title>
+<meta name="description" content="Clay County Basketball Academy tryouts are Saturday, February 6, 2027. Boys and girls, elementary focus, Clay County, Florida. Register now to reserve your spot.">
 <link rel="icon" href="assets/img/logo.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -114,6 +114,11 @@
   @media (max-width:900px){
     .hero{grid-template-columns:1fr;padding-top:36px;}
   }
+
+  .countdown{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap;}
+  .countdown-item{border:1px solid var(--line);background:rgba(10,13,12,0.55);border-radius:16px;padding:12px 16px;min-width:76px;text-align:center;}
+  .countdown-item .num{display:block;font-family:'Anton',sans-serif;font-size:28px;color:var(--mint);line-height:1;}
+  .countdown-item .lbl{display:block;font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--dim);margin-top:4px;}
 
   .bounce-stage{position:relative;width:100%;max-width:260px;height:260px;margin:0 auto;}
   .bounce-court{position:absolute;inset:0;border:2px solid var(--line);border-radius:24px;background:radial-gradient(circle at 50% 100%, rgba(110,231,192,0.10), transparent 70%);}
@@ -233,7 +238,7 @@
       <a href="#season">The Season</a>
       <a href="#signup">Sign Up</a>
     </div>
-    <a class="btn primary small" href="#signup">Get Season Updates</a>
+    <a class="btn primary small" href="#signup">Register For Tryouts</a>
   </div>
 </nav>
 
@@ -243,16 +248,22 @@
   </div>
   <div class="hero-veil"></div>
   <div class="hero-inner">
-    <div class="eyebrow">Elementary &amp; Middle School Basketball, Clay County FL</div>
-    <h1 class="display">Not The Most Skilled Player On The Team Yet? Good. That Is Exactly Who CCBA Is Built For.</h1>
-    <p class="hero-sub">Clay County Basketball Academy is a seasonal skills program for elementary and middle school players, boys and girls both. The focus is fundamentals, confidence, and real development, so players are ready for middle school ball, high school ball, and elite level basketball when the time is right, without the pressure of an elite program before they are ready for it.</p>
+    <div class="eyebrow">Tryouts, Boys &amp; Girls, Elementary Focus, Clay County FL</div>
+    <h1 class="display">Tryouts Are Saturday, February 6. This Is How A Player Gets On The Spring Roster.</h1>
+    <p class="hero-sub">Clay County Basketball Academy is a seasonal skills program for elementary players, boys and girls both, with real coaching and real rules. The Spring season runs March through the end of May, two practices a week plus six tournaments, and every roster spot is filled through this one tryout.</p>
     <div class="hero-tags">
-      <span class="tag">Seasonal Program</span>
-      <span class="tag">Boys &amp; Girls, Elementary &amp; Middle School</span>
-      <span class="tag">Built For The Next Level</span>
+      <span class="tag">Tryouts: Sat, Feb 6</span>
+      <span class="tag">Boys &amp; Girls, Elementary Focus</span>
+      <span class="tag">$550 Spring Season</span>
+    </div>
+    <div class="countdown" id="countdown" aria-live="polite">
+      <div class="countdown-item"><span class="num" id="cdDays">00</span><span class="lbl">Days</span></div>
+      <div class="countdown-item"><span class="num" id="cdHours">00</span><span class="lbl">Hours</span></div>
+      <div class="countdown-item"><span class="num" id="cdMinutes">00</span><span class="lbl">Minutes</span></div>
+      <div class="countdown-item"><span class="num" id="cdSeconds">00</span><span class="lbl">Seconds</span></div>
     </div>
     <div class="hero-cta">
-      <a class="btn primary" href="#signup">Get Notified For Next Season</a>
+      <a class="btn primary" href="#signup">Register For Tryouts</a>
       <a class="btn ghost" href="#about">About CCBA</a>
     </div>
   </div>
@@ -303,7 +314,7 @@
       </div>
       <div class="card who-card" data-reveal>
         <h3>Middle School Players</h3>
-        <p>Getting game ready for school tryouts and for the jump into more competitive travel basketball.</p>
+        <p>This tryout is built around elementary players. Middle schoolers looking for the next step are welcome to reach out, CCBA can point you to a trusted program.</p>
       </div>
       <div class="card who-card" data-reveal>
         <h3>Not Yet Elite, Not A Problem</h3>
@@ -317,11 +328,11 @@
   <div class="wrap">
     <div class="season-banner" data-reveal>
       <div>
-        <div class="eyebrow">Please Read Before You Sign Up</div>
-        <div class="display">This Is A Seasonal Program, Not Year Round</div>
-        <p>CCBA does not run every month of the year. Seasons launch when enough families sign up to make it worth it, so putting a name on the list below is not a formality. It is literally what tells CCBA when to open the next season.</p>
-        <p>Spring Basketball typically runs March through July, but that only happens again if enough players are signed up ahead of time.</p>
-        <div class="callout">No signups, no season. It really is that simple.</div>
+        <div class="eyebrow">The Spring Season</div>
+        <div class="display">Here Is Exactly What You Are Signing Up For</div>
+        <p>Spring season runs March through the end of May: two practices a week plus six tournaments, boys and girls both, elementary focus. The cost is $550 for the full season, due by Cash App to $claycountybball once your player is placed on the roster.</p>
+        <p>Every roster spot is filled through the tryout. There is no other way onto the team this season.</p>
+        <div class="callout">Tryouts: Saturday, February 6, 2027. Up to 100 players. No tryout, no roster spot.</div>
       </div>
       <div class="season-photo">
         <img src="assets/img/champions.jpg" alt="CCBA players holding a championship banner after a tournament win">
@@ -333,9 +344,9 @@
 <section id="signup">
   <div class="wrap">
     <div class="section-head center" data-reveal>
-      <div class="eyebrow">Get On The List</div>
-      <div class="display">Sign Up To Hear When The Next Season Opens</div>
-      <p>Fill this out and you will be the first to know when registration opens. This is the only way to make sure you do not miss it.</p>
+      <div class="eyebrow">Tryout Registration</div>
+      <div class="display">Reserve Your Spot For Tryouts</div>
+      <p>Tryouts are Saturday, February 6, 2027. Location and exact start time will be announced as the date gets closer, doors open no earlier than 10am. Register below so you do not miss it.</p>
     </div>
 
     <form class="signup-shell" data-reveal name="signup" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
@@ -368,26 +379,17 @@
 
       <div class="field-row">
         <div class="field">
-          <label for="phone">Phone (optional)</label>
-          <input type="tel" id="phone" name="Phone">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="Phone" required>
         </div>
         <div class="field">
-          <label>Which season interests you</label>
-          <div class="radio-row">
-            <label class="radio-opt"><input type="radio" name="Season Interest" value="Spring" checked> Spring</label>
-            <label class="radio-opt"><input type="radio" name="Season Interest" value="Fall or Winter"> Fall or Winter</label>
-            <label class="radio-opt"><input type="radio" name="Season Interest" value="Either, not sure yet"> Either, not sure yet</label>
-          </div>
+          <label for="message">Anything you want us to know (optional)</label>
+          <input type="text" id="message" name="Message" placeholder="Experience level, school, position, questions for us">
         </div>
       </div>
 
-      <div class="field">
-        <label for="message">Anything you want us to know (optional)</label>
-        <textarea id="message" name="Message" placeholder="Their experience level, school, position, questions for us, anything at all."></textarea>
-      </div>
-
-      <button type="submit" class="btn primary" style="width:100%;text-align:center;">Notify Me About The Next Season</button>
-      <p class="form-note">Your info goes straight to CCBA. Coach Tenise will reach out personally once the next season is confirmed.</p>
+      <button type="submit" class="btn primary" style="width:100%;text-align:center;">Reserve My Tryout Spot</button>
+      <p class="form-note">Your info goes straight to CCBA. Coach Tenise will text or email the confirmed time and location as the date gets closer, (904) 290-0261 or coachthaynes@gmail.com.</p>
     </form>
   </div>
 </section>
@@ -416,19 +418,19 @@
           <span class="brand-sub">Youth Skills Program</span>
         </span>
       </div>
-      <p class="footer-tagline">A seasonal skills program for elementary and middle school players in Clay County, boys and girls both, built to get them ready for what is next.</p>
+      <p class="footer-tagline">A seasonal skills program for elementary players in Clay County, boys and girls both, built to get them ready for what is next.</p>
       <div class="social-links">
-        <a href="#" aria-label="Instagram" target="_blank" rel="noopener">
+        <a href="https://www.instagram.com/claycountybball" aria-label="Instagram" target="_blank" rel="noopener">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
         </a>
-        <a href="#" aria-label="Facebook" target="_blank" rel="noopener">
+        <a href="https://www.facebook.com/claycountybball" aria-label="Facebook" target="_blank" rel="noopener">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9h3V6h-3c-2 0-3.5 1.5-3.5 3.5V12H8v3h2.5v6H14v-6h2.5l.5-3H14V9.8c0-.5.3-.8.8-.8z"/></svg>
         </a>
       </div>
     </div>
     <div class="foot-bottom">
-      <div>&copy; 2026 Clay County Basketball Academy. All rights reserved.</div>
-      <div><a href="#signup" style="color:var(--mint);font-weight:600;">Sign up for season updates</a></div>
+      <div>&copy; <span id="copyYear">2027</span> Clay County Basketball Academy. All rights reserved.</div>
+      <div><a href="tel:+19042900261" style="color:var(--mint);font-weight:600;">(904) 290-0261</a> &middot; <a href="mailto:coachthaynes@gmail.com" style="color:var(--mint);font-weight:600;">coachthaynes@gmail.com</a></div>
     </div>
   </div>
 </footer>
@@ -447,6 +449,37 @@
   }
   document.addEventListener('scroll', onScroll, {passive:true});
   onScroll();
+
+  var copyYearEl = document.getElementById('copyYear');
+  if(copyYearEl){ copyYearEl.textContent = String(new Date().getFullYear()); }
+
+  var tryoutDate = new Date('2027-02-06T00:00:00');
+  var cdDays = document.getElementById('cdDays');
+  var cdHours = document.getElementById('cdHours');
+  var cdMinutes = document.getElementById('cdMinutes');
+  var cdSeconds = document.getElementById('cdSeconds');
+  var countdownEl = document.getElementById('countdown');
+  function pad(n){ return n < 10 ? '0' + n : String(n); }
+  function updateCountdown(){
+    var diff = tryoutDate.getTime() - Date.now();
+    if(diff <= 0){
+      if(countdownEl){ countdownEl.innerHTML = '<div class="countdown-item" style="min-width:auto;padding:12px 20px;"><span class="lbl" style="font-size:13px;">Tryout day is here</span></div>'; }
+      return;
+    }
+    var totalSeconds = Math.floor(diff / 1000);
+    var days = Math.floor(totalSeconds / 86400);
+    var hours = Math.floor((totalSeconds % 86400) / 3600);
+    var minutes = Math.floor((totalSeconds % 3600) / 60);
+    var seconds = totalSeconds % 60;
+    if(cdDays) cdDays.textContent = pad(days);
+    if(cdHours) cdHours.textContent = pad(hours);
+    if(cdMinutes) cdMinutes.textContent = pad(minutes);
+    if(cdSeconds) cdSeconds.textContent = pad(seconds);
+  }
+  if(cdDays){
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  }
 
   var heroEl = document.getElementById('top');
   var heroImg = document.getElementById('heroBgImg');
