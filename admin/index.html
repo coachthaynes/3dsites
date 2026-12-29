@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>CCBA Site Dashboard</title>
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0d0c; --panel:#111815; --panel-2:#152019; --line:rgba(255,255,255,0.12);
+    --white:#FFFFFF; --dim:rgba(255,255,255,0.7); --mint:#6EE7C0; --mint-deep:#3FBE96;
+    --bad:#ff8a8a;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;background:var(--bg);color:var(--white);font-family:'Poppins',sans-serif;}
+  .display{font-family:'Anton',sans-serif;font-weight:400;letter-spacing:0.01em;}
+  a{color:inherit;}
+  .wrap{max-width:1180px;margin:0 auto;padding:30px 20px 60px;}
+
+  .gate{min-height:100vh;display:flex;align-items:center;justify-content:center;}
+  .gate-box{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:40px;max-width:380px;width:100%;text-align:center;}
+  .gate-box h1{font-size:20px;margin:0 0 6px;}
+  .gate-box p{color:var(--dim);font-size:13.5px;margin:0 0 20px;}
+  .gate-box input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel-2);color:var(--white);font-size:14px;margin-bottom:14px;}
+  .gate-box button{width:100%;padding:12px;border-radius:10px;border:none;background:var(--mint);color:#06231a;font-weight:700;font-size:14px;cursor:pointer;}
+  .gate-box .err{color:var(--bad);font-size:12.5px;margin-top:12px;min-height:16px;}
+
+  header{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px;flex-wrap:wrap;gap:14px;}
+  header h1{font-size:24px;margin:0;}
+  header .sub{color:var(--dim);font-size:13px;}
+  .lockbtn{background:transparent;border:1px solid var(--line);color:var(--dim);padding:8px 16px;border-radius:999px;font-size:12.5px;cursor:pointer;}
+  .lockbtn:hover{border-color:var(--mint);color:var(--mint);}
+
+  .links-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-bottom:38px;}
+  .link-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;text-decoration:none;display:block;}
+  .link-card:hover{border-color:var(--mint);}
+  .link-card .kicker{color:var(--mint);font-size:10.5px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;}
+  .link-card h3{font-size:15px;margin:8px 0 4px;}
+  .link-card p{color:var(--dim);font-size:12.5px;margin:0;line-height:1.5;}
+
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;margin-bottom:24px;}
+  .panel h2{font-size:17px;margin:0 0 4px;}
+  .panel .note{color:var(--dim);font-size:12.5px;margin:0 0 18px;}
+
+  table{width:100%;border-collapse:collapse;font-size:13px;}
+  th{text-align:left;color:var(--mint);font-size:11px;letter-spacing:0.06em;text-transform:uppercase;padding:8px 10px;border-bottom:1px solid var(--line);}
+  td{padding:10px;border-bottom:1px solid var(--line);color:var(--dim);vertical-align:top;}
+  tr:last-child td{border-bottom:none;}
+  .yes{color:var(--mint);font-weight:700;}
+  .no{color:var(--bad);font-weight:700;}
+  .empty{color:var(--dim);font-size:13.5px;padding:20px 0;text-align:center;}
+  .table-wrap{overflow-x:auto;}
+</style>
+</head>
+<body>
+
+<div id="gate" class="gate">
+  <div class="gate-box">
+    <h1 class="display">CCBA Site Dashboard</h1>
+    <p>Enter the admin key to continue.</p>
+    <input type="password" id="keyInput" placeholder="Admin key" autocomplete="off">
+    <button id="unlockBtn">Unlock</button>
+    <div class="err" id="gateErr"></div>
+  </div>
+</div>
+
+<div id="dashboard" class="wrap" style="display:none;">
+  <header>
+    <div>
+      <h1 class="display">CCBA Site Dashboard</h1>
+      <div class="sub">Clay County Basketball Academy</div>
+    </div>
+    <button class="lockbtn" id="lockBtn">Lock Dashboard</button>
+  </header>
+
+  <div class="links-grid">
+    <a class="link-card" href="https://app.netlify.com/sites/claycountybasketball/forms" target="_blank" rel="noopener">
+      <div class="kicker">Hosting</div>
+      <h3>Netlify Dashboard</h3>
+      <p>Form submissions, deploy history, and site settings for claycountybball.com.</p>
+    </a>
+    <a class="link-card" href="https://resend.com/emails" target="_blank" rel="noopener">
+      <div class="kicker">Email</div>
+      <h3>Resend Dashboard</h3>
+      <p>Every confirmation email sent, delivery status, and your audience list.</p>
+    </a>
+    <a class="link-card" href="https://drive.google.com/drive/folders/1V3nXjZTn8Tv8tD0Pb3-vrvI63K7FJxBU" target="_blank" rel="noopener">
+      <div class="kicker">Content</div>
+      <h3>Book &amp; Course Source</h3>
+      <p>Edit the Basketball IQ Handbook and Unshakable Athlete docs here, then ask Claude to rebuild the PDFs.</p>
+    </a>
+    <a class="link-card" href="https://github.com/coachthaynes/CCBA" target="_blank" rel="noopener">
+      <div class="kicker">Code</div>
+      <h3>Site Repository</h3>
+      <p>The CCBA site source code and version history on GitHub.</p>
+    </a>
+    <a class="link-card" href="https://dashboard.stripe.com/" target="_blank" rel="noopener">
+      <div class="kicker">Payments</div>
+      <h3>Stripe Dashboard</h3>
+      <p>Payment Links, orders, and payouts for the handbook and course once set up.</p>
+    </a>
+  </div>
+
+  <div class="panel">
+    <h2>Tryout Registrations</h2>
+    <p class="note">Logged automatically as players register. Registrations from before this dashboard existed only live in the Netlify Forms tab above.</p>
+    <div class="table-wrap">
+      <table id="regTable">
+        <thead>
+          <tr>
+            <th>Submitted</th>
+            <th>Player</th>
+            <th>Parent</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Message</th>
+            <th>Confirmation Email</th>
+          </tr>
+        </thead>
+        <tbody id="regBody"></tbody>
+      </table>
+      <div class="empty" id="regEmpty" style="display:none;">No registrations logged yet.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var STORAGE_KEY = "ccbaAdminKey";
+
+  var gate = document.getElementById("gate");
+  var dash = document.getElementById("dashboard");
+  var keyInput = document.getElementById("keyInput");
+  var gateErr = document.getElementById("gateErr");
+
+  function showDashboard(){
+    gate.style.display = "none";
+    dash.style.display = "block";
+    loadData();
+  }
+
+  function tryKey(key){
+    return fetch("/.netlify/functions/admin-data", {
+      headers: { "x-admin-key": key }
+    }).then(function(res){
+      if (!res.ok) throw new Error("bad key");
+      return res.json();
+    });
+  }
+
+  function renderRegistrations(data){
+    var body = document.getElementById("regBody");
+    var empty = document.getElementById("regEmpty");
+    body.innerHTML = "";
+    var regs = data.registrations || [];
+    if (regs.length === 0) {
+      empty.style.display = "block";
+      return;
+    }
+    empty.style.display = "none";
+    regs.forEach(function(r){
+      var tr = document.createElement("tr");
+      var sentLabel = r.emailSent ? '<span class="yes">Sent</span>' : '<span class="no">' + (r.emailError || "Not sent") + '</span>';
+      tr.innerHTML =
+        "<td>" + new Date(r.submittedAt).toLocaleString() + "</td>" +
+        "<td>" + (r.playerName || "") + "</td>" +
+        "<td>" + (r.parentName || "") + "</td>" +
+        "<td>" + (r.email || "") + "</td>" +
+        "<td>" + (r.phone || "") + "</td>" +
+        "<td>" + (r.message || "") + "</td>" +
+        "<td>" + sentLabel + "</td>";
+      body.appendChild(tr);
+    });
+  }
+
+  function loadData(){
+    var key = sessionStorage.getItem(STORAGE_KEY);
+    if (!key) return;
+    tryKey(key).then(renderRegistrations).catch(function(){
+      sessionStorage.removeItem(STORAGE_KEY);
+      dash.style.display = "none";
+      gate.style.display = "flex";
+      gateErr.textContent = "Session expired, enter the key again.";
+    });
+  }
+
+  document.getElementById("unlockBtn").addEventListener("click", function(){
+    var key = keyInput.value.trim();
+    if (!key) return;
+    gateErr.textContent = "";
+    tryKey(key).then(function(data){
+      sessionStorage.setItem(STORAGE_KEY, key);
+      showDashboard();
+      renderRegistrations(data);
+    }).catch(function(){
+      gateErr.textContent = "Incorrect key.";
+    });
+  });
+
+  keyInput.addEventListener("keydown", function(e){
+    if (e.key === "Enter") document.getElementById("unlockBtn").click();
+  });
+
+  document.getElementById("lockBtn").addEventListener("click", function(){
+    sessionStorage.removeItem(STORAGE_KEY);
+    dash.style.display = "none";
+    gate.style.display = "flex";
+    keyInput.value = "";
+  });
+
+  var existingKey = sessionStorage.getItem(STORAGE_KEY);
+  if (existingKey) {
+    tryKey(existingKey).then(function(data){
+      showDashboard();
+      renderRegistrations(data);
+    }).catch(function(){
+      sessionStorage.removeItem(STORAGE_KEY);
+    });
+  }
+})();
+</script>
+</body>
+</html>
