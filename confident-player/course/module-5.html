@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 5, For Parents</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="../../assets/img/logo.png" alt="Clay County Basketball Academy logo">
+      <span class="brand-text">
+        <span class="brand-name">The Unshakable Athlete</span>
+        <span class="brand-sub">Module 5 Of 5</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">All Modules</a>
+    </div>
+    <a class="btn ghost small" href="index.html">Exit Module</a>
+  </div>
+</nav>
+
+<div class="wrap" style="padding-top:40px;">
+  <span class="eyebrow">Module 5, For Parents</span>
+  <h1 class="display" style="font-size:clamp(26px,4vw,38px);margin-top:10px;">For Parents</h1>
+  <p style="color:var(--dim);font-size:15px;line-height:1.7;max-width:70ch;">When a player comes off the court, their brain is drained and emotional. Technical advice usually feels like an attack, not help. This module is for the parent to work through.</p>
+</div>
+
+<section style="padding-top:20px;">
+  <div class="wrap" style="max-width:800px;">
+
+    <div class="lesson">
+      <h3>Lesson 5.1, What To Say, And What Not To</h3>
+      <p>Replace technical fixes with these five phrases: "I love watching you play." "I loved how hard you worked for that loose ball." "I saw you Flush that mistake, that was impressive." "How do your legs feel, do you need a recovery snack?" "Did you have fun out there today?"</p>
+    </div>
+
+    <div class="activity">
+      <div class="kicker">Do The Work</div>
+      <h4>Practice The Script</h4>
+      <p>Pick two of the five phrases above that feel most natural for you to say, and write them in your own words so they are ready for the next game.</p>
+      <textarea data-activity-key="m5-script" placeholder="My two go to phrases are..."></textarea>
+      <div class="saved-note"></div>
+    </div>
+
+    <div class="lesson">
+      <h3>Lesson 5.2, Playing Time And Development Truths</h3>
+      <p>Playing time is a lagging indicator, it is the result of work done weeks ago, not a measure of a child's worth. Practice is where the bucket is filled, games are just where it is shown. A game without minutes is still data, not a verdict.</p>
+    </div>
+
+    <div class="lesson">
+      <h3>Lesson 5.3, The Car Ride Home Rule</h3>
+      <p>The drive home is the danger zone for criticism. The golden rule is "Silence Is Support," unless the athlete brings up the game first, do not talk about it. Let them decompress.</p>
+      <p>The Parent And Player Agreement has three parts: the 2 hour buffer, no game talk for at least 2 hours after the final whistle. The ask first policy, "Are you open to hearing one thing I saw today, or do you just want to relax?" The effort focus, when you do talk, lead with effort and attitude before any technical note.</p>
+    </div>
+
+    <div class="activity">
+      <div class="kicker">Do The Work</div>
+      <h4>Make The Agreement</h4>
+      <p>Talk through the Parent And Player Agreement with your athlete before your next game, then write down what you both agreed to.</p>
+      <textarea data-activity-key="m5-agreement" placeholder="We agreed that..."></textarea>
+      <div class="saved-note"></div>
+    </div>
+
+    <div class="quiz">
+      <h3>Quick Test</h3>
+      <p class="sub">Answer each question to check what stuck. Your module gets marked complete once you answer all of them.</p>
+      <div id="quiz5"></div>
+      <div class="quiz-result" id="quiz5-result"></div>
+    </div>
+
+    <div class="module-nav">
+      <a class="btn ghost" href="module-4.html">Back, Module 4</a>
+      <a class="btn primary" href="index.html">Finish, Back To All Modules</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-bottom" style="border-top:none;justify-content:center;">
+      <div>You finished all five modules? Check out <a href="../handbook.html" style="color:var(--mint);font-weight:600;">The Basketball IQ Handbook</a> next.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="course.js"></script>
+<script>
+  CourseProgress.wireActivityTextareas();
+  CourseProgress.initQuiz('quiz5', [
+    {
+      q: "The Car Ride Home Rule says...",
+      options: ["Talk through every mistake right away", "Let your child bring up the game first"],
+      correct: 1
+    },
+    {
+      q: "True or false: playing time is a direct measure of a child's worth as a player.",
+      options: ["True", "False, it is a lagging indicator of recent practice, not worth"],
+      correct: 1
+    },
+    {
+      q: "Which is one of the five Confidence Building phrases?",
+      options: ["\"You should have passed it.\"", "\"I love watching you play.\""],
+      correct: 1
+    }
+  ], 'm5');
+</script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 3, Playing Smart</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="../../assets/img/logo.png" alt="Clay County Basketball Academy logo">
+      <span class="brand-text">
+        <span class="brand-name">The Unshakable Athlete</span>
+        <span class="brand-sub">Module 3 Of 5</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">All Modules</a>
+    </div>
+    <a class="btn ghost small" href="index.html">Exit Module</a>
+  </div>
+</nav>
+
+<div class="wrap" style="padding-top:40px;">
+  <span class="eyebrow">Module 3</span>
+  <h1 class="display" style="font-size:clamp(26px,4vw,38px);margin-top:10px;">Playing Smart</h1>
+  <p style="color:var(--dim);font-size:15px;line-height:1.7;max-width:70ch;">A bad shot is not just a miss, it is a turnover that kills your team's rhythm and your own confidence. Smart players read the game instead of just reacting to it.</p>
+</div>
+
+<section style="padding-top:20px;">
+  <div class="wrap" style="max-width:800px;">
+
+    <div class="lesson">
+      <h3>Lesson 3.1, Shot Selection Made Simple</h3>
+      <p>Before you pull the trigger, your brain should check three boxes: <strong>In Range</strong>, have I made this shot consistently in practice. <strong>On Balance</strong>, are my feet set. <strong>Open</strong>, do I have a clear look at the rim.</p>
+      <p>When you take a good shot and miss, you stay confident because you executed the right process, you know the next one will likely fall.</p>
+    </div>
+
+    <div class="activity">
+      <div class="kicker">Do The Work</div>
+      <h4>The Shot Decision Checklist</h4>
+      <p>Think back to your last game or practice. Pick three shots you took and run each one through the checklist, in range, on balance, open. Were they good shots even if they missed?</p>
+      <textarea data-activity-key="m3-shots" placeholder="Shot 1 was... Shot 2 was... Shot 3 was..."></textarea>
+      <div class="saved-note"></div>
+    </div>
+
+    <div class="lesson">
+      <h3>Lesson 3.2, Spacing Creates Confidence</h3>
+      <p>Imagine every teammate connected by a 15 to 18 foot string. If a teammate drives toward you, move away to keep that distance. Proper spacing pulls defenders away from the basket and opens up lanes. If you feel stuck or crowded, you are probably too close to the ball.</p>
+    </div>
+
+    <div class="lesson">
+      <h3>Lesson 3.3, Reading Defenders 101</h3>
+      <p>Beginners watch the ball or a defender's hands, which move fast and can fake you out. Elite players watch the hips. Square hips mean the defender is in a strong position, do not drive yet. Turned hips mean they have opened the gate, attack their lead shoulder.</p>
+    </div>
+
+    <div class="activity">
+      <div class="kicker">Do The Work</div>
+      <h4>The Defensive Scout Drill</h4>
+      <p>During your next scrimmage or game, pick one defender and do not look at the ball for five straight possessions. Watch only their hips. Are they high or low? Leaning one way? Try to predict which way they will move before they move. Write what you noticed.</p>
+      <textarea data-activity-key="m3-scout" placeholder="What did you notice watching a defender's hips?"></textarea>
+      <div class="saved-note"></div>
+    </div>
+
+    <div class="quiz">
+      <h3>Quick Test</h3>
+      <p class="sub">Answer each question to check what stuck. Your module gets marked complete once you answer all of them.</p>
+      <div id="quiz3"></div>
+      <div class="quiz-result" id="quiz3-result"></div>
+    </div>
+
+    <div class="module-nav">
+      <a class="btn ghost" href="module-2.html">Back, Module 2</a>
+      <a class="btn primary" href="module-4.html">Next, Module 4</a>
+    </div>
+
+  </div>
+</section>
+
+<script src="course.js"></script>
+<script>
+  CourseProgress.wireActivityTextareas();
+  CourseProgress.initQuiz('quiz3', [
+    {
+      q: "The Shot Decision Checklist checks In Range, On Balance, and...",
+      options: ["Open", "Fast", "Loud"],
+      correct: 0
+    },
+    {
+      q: "Elite players read a defender's... to predict their next move.",
+      options: ["Shoes", "Hips", "Eyes"],
+      correct: 1
+    },
+    {
+      q: "True or false: good spacing means staying right next to the teammate who has the ball.",
+      options: ["True", "False, teammates should stay 15 to 18 feet apart"],
+      correct: 1
+    }
+  ], 'm3');
+</script>
+</body>
+</html>

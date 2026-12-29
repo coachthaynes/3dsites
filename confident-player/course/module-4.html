@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 4, Routines And Resets</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="../../assets/img/logo.png" alt="Clay County Basketball Academy logo">
+      <span class="brand-text">
+        <span class="brand-name">The Unshakable Athlete</span>
+        <span class="brand-sub">Module 4 Of 5</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">All Modules</a>
+    </div>
+    <a class="btn ghost small" href="index.html">Exit Module</a>
+  </div>
+</nav>
+
+<div class="wrap" style="padding-top:40px;">
+  <span class="eyebrow">Module 4</span>
+  <h1 class="display" style="font-size:clamp(26px,4vw,38px);margin-top:10px;">Routines And Resets</h1>
+  <p style="color:var(--dim);font-size:15px;line-height:1.7;max-width:70ch;">Nerves are just unused energy. A routine channels that energy into focus. The game is a series of waves, when you get knocked off, you need a tool to get back on.</p>
+</div>
+
+<section style="padding-top:20px;">
+  <div class="wrap" style="max-width:800px;">
+
+    <div class="lesson">
+      <h3>Lesson 4.1, Pre Game Confidence Routine</h3>
+      <p>Avoid the energy drainers before a game: scrolling phones and social media, or hype overload too early that leads to an early crash. Instead, try this 30 minute routine. 30 minutes left, dynamic stretch to wake up the body. 20 minutes left, the certainty drill, do the easiest thing you are good at, like 20 layups. 10 minutes left, visualize one Flush moment and one Hustle play. 5 minutes left, pick one anchor word for the day, like Relentless, Smooth, or Locked.</p>
+    </div>
+
+    <div class="activity">
+      <div class="kicker">Do The Work</div>
+      <h4>Build Your Own Routine</h4>
+      <p>Write out your own version of the 30 minute routine, and pick your anchor word for your next game.</p>
+      <textarea data-activity-key="m4-routine" placeholder="My anchor word is... My routine is..."></textarea>
+      <div class="saved-note"></div>
+    </div>
+
+    <div class="lesson">
+      <h3>Lesson 4.2, In Game Reset Tools</h3>
+      <p>Pick a go to tool for when panic starts to rise. Tactical breathing, four seconds in through the nose, four seconds out through the mouth. The uniform snap, gently snap your jersey or shorts to pull your mind back to your body. A self talk cue, a short phrase like "Next play" or "Hunt the ball."</p>
+    </div>
+
+    <div class="lesson">
+      <h3>Lesson 4.3, After The Game, Win Or Lose</h3>
+      <p>The 30 minutes after a game are the most dangerous for your confidence. Ignore the coulda shoulda woulda and outside noise. Confident players treat every game like a gold mine, sift through the mistakes to find the lessons.</p>
+    </div>
+
+    <div class="activity">
+      <div class="kicker">Do The Work</div>
+      <h4>Post Game Reflection Sheet</h4>
+      <p>Fill this out within two hours of your next game. Did I keep my Hustle Identity even when things went wrong? What is one thing I did well? What is one mistake I can fix in practice tomorrow?</p>
+      <textarea data-activity-key="m4-reflection" placeholder="Hustle Identity kept: ... One thing I did well: ... One thing to fix: ..."></textarea>
+      <div class="saved-note"></div>
+    </div>
+
+    <div class="quiz">
+      <h3>Quick Test</h3>
+      <p class="sub">Answer each question to check what stuck. Your module gets marked complete once you answer all of them.</p>
+      <div id="quiz4"></div>
+      <div class="quiz-result" id="quiz4-result"></div>
+    </div>
+
+    <div class="module-nav">
+      <a class="btn ghost" href="module-3.html">Back, Module 3</a>
+      <a class="btn primary" href="module-5.html">Next, Module 5</a>
+    </div>
+
+  </div>
+</section>
+
+<script src="course.js"></script>
+<script>
+  CourseProgress.wireActivityTextareas();
+  CourseProgress.initQuiz('quiz4', [
+    {
+      q: "Tactical breathing means...",
+      options: ["4 seconds in through the nose, 4 seconds out through the mouth", "Holding your breath as long as you can"],
+      correct: 0
+    },
+    {
+      q: "True or false: scrolling social media right before a game is a good way to get focused.",
+      options: ["True", "False, it is an energy drainer"],
+      correct: 1
+    },
+    {
+      q: "The Post Game Reflection Sheet should be filled out...",
+      options: ["A week later, once you've forgotten the details", "Within 2 hours of the game"],
+      correct: 1
+    }
+  ], 'm4');
+</script>
+</body>
+</html>

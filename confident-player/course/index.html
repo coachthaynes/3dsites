@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Unshakable Athlete, Course Modules</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="../index.html" class="brand">
+      <img src="../../assets/img/logo.png" alt="Clay County Basketball Academy logo">
+      <span class="brand-text">
+        <span class="brand-name">The Unshakable Athlete</span>
+        <span class="brand-sub">The Confident Player Project</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Back To Overview</a>
+    </div>
+    <a class="btn ghost small" href="../../assets/downloads/the-unshakable-athlete.pdf" download>Download Guide</a>
+  </div>
+</nav>
+
+<div class="hero" style="padding-bottom:30px;">
+  <div class="wrap">
+    <span class="eyebrow">Welcome</span>
+    <h1 class="display">Work Through The Course, One Module At A Time</h1>
+    <p class="lead">Five modules, same as a real classroom unit, read the lesson, do the activity, then take the quick test at the end before moving on. Your progress is saved automatically on this device.</p>
+  </div>
+</div>
+
+<section style="padding-top:20px;">
+  <div class="wrap">
+    <div class="progress-wrap">
+      <div class="progress-label">
+        <span id="progressLabel">0 of 5 modules complete</span>
+        <span>Saved on this device</span>
+      </div>
+      <div class="progress-bar"><div class="progress-fill" id="progressFill" style="width:0%;"></div></div>
+    </div>
+
+    <div class="module-grid">
+      <div class="module-card" id="card-m1">
+        <span class="check">Complete</span>
+        <div class="modnum">Module 1</div>
+        <h3>The Mental Mechanics Of Performance</h3>
+        <p>What confidence actually is, and how to recover fast from a mistake instead of carrying it with you.</p>
+        <a class="btn primary small" href="module-1.html">Start Module 1</a>
+      </div>
+      <div class="module-card" id="card-m2">
+        <span class="check">Complete</span>
+        <div class="modnum">Module 2</div>
+        <h3>Identity Before Skill</h3>
+        <p>Anchoring your value to effort and decisions instead of the scoreboard, and why fearless players learn faster.</p>
+        <a class="btn primary small" href="module-2.html">Start Module 2</a>
+      </div>
+      <div class="module-card" id="card-m3">
+        <span class="check">Complete</span>
+        <div class="modnum">Module 3</div>
+        <h3>Playing Smart</h3>
+        <p>Shot selection, spacing, and reading a defender's hips instead of their hands.</p>
+        <a class="btn primary small" href="module-3.html">Start Module 3</a>
+      </div>
+      <div class="module-card" id="card-m4">
+        <span class="check">Complete</span>
+        <div class="modnum">Module 4</div>
+        <h3>Routines And Resets</h3>
+        <p>A pre game confidence routine, in game reset tools, and how to reflect after a win or a loss.</p>
+        <a class="btn primary small" href="module-4.html">Start Module 4</a>
+      </div>
+      <div class="module-card" id="card-m5">
+        <span class="check">Complete</span>
+        <div class="modnum">Module 5</div>
+        <h3>For Parents</h3>
+        <p>What to say right after the game, the truth about playing time, and the car ride home rule.</p>
+        <a class="btn primary small" href="module-5.html">Start Module 5</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-bottom" style="border-top:none;justify-content:center;">
+      <div>&copy; <span id="copyYear">2027</span> Clay County Basketball Academy. All rights reserved.</div>
+    </div>
+  </div>
+</footer>
+
+<script src="course.js"></script>
+<script>
+  document.getElementById('copyYear').textContent = String(new Date().getFullYear());
+  CourseProgress.renderModuleGrid([
+    { id: 'm1' }, { id: 'm2' }, { id: 'm3' }, { id: 'm4' }, { id: 'm5' }
+  ]);
+</script>
+</body>
+</html>

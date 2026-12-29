@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 1, The Mental Mechanics Of Performance</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="../../assets/img/logo.png" alt="Clay County Basketball Academy logo">
+      <span class="brand-text">
+        <span class="brand-name">The Unshakable Athlete</span>
+        <span class="brand-sub">Module 1 Of 5</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">All Modules</a>
+    </div>
+    <a class="btn ghost small" href="index.html">Exit Module</a>
+  </div>
+</nav>
+
+<div class="wrap" style="padding-top:40px;">
+  <span class="eyebrow">Module 1</span>
+  <h1 class="display" style="font-size:clamp(26px,4vw,38px);margin-top:10px;">The Mental Mechanics Of Performance</h1>
+  <p style="color:var(--dim);font-size:15px;line-height:1.7;max-width:70ch;">Confidence is not a feeling that arrives by luck, it is a physical resource you build. Think of it as a bucket you are responsible for filling every single day.</p>
+</div>
+
+<section style="padding-top:20px;">
+  <div class="wrap" style="max-width:800px;">
+
+    <div class="lesson">
+      <h3>The Lie Vs The Truth</h3>
+      <p><strong>The Lie:</strong> "I'll feel confident once I start seeing results, making shots, winning games."</p>
+      <p><strong>The Truth:</strong> "I am confident because of my preparation. My confidence is based on the reps I did this morning, not the result of the next play."</p>
+      <p><strong>How To Fill The Bucket:</strong> every practice session adds a layer of concrete to the bottom of your bucket, that is the floor you stand on when things get hard. Positive self talk is the sealant, if you practice hard but talk down to yourself, your bucket has holes. High performance self talk is not "I'm the best," it is "I am prepared for this."</p>
+    </div>
+
+    <div class="lesson">
+      <h3>Lesson 1.2, The Mistake Response</h3>
+      <p>In fast moving sports, clinging to a mistake is the fastest way to make a second one. You need a physical and verbal trigger to let go of the past and return to the present, this is called The Flush.</p>
+      <p><strong>Physical trigger:</strong> a quick tugging motion with your hand. <strong>Verbal trigger:</strong> saying "Next Play" or "Snap Back."</p>
+    </div>
+
+    <div class="activity">
+      <div class="kicker">Do The Work</div>
+      <h4>Practice The Flush</h4>
+      <p>At your next practice, try this drill with a parent, coach, or teammate: do a drill like a layup or a pass, intentionally miss it on purpose, then immediately do the physical Flush motion and say "Next Play" out loud, then sprint to your next spot without looking down. Repeat until it feels automatic.</p>
+      <p>Once you have tried it, write down how it felt below.</p>
+      <textarea data-activity-key="m1-flush" placeholder="What did you notice when you practiced the Flush?"></textarea>
+      <div class="saved-note"></div>
+    </div>
+
+    <div class="lesson">
+      <h3>Lesson 1.3, Escaping The Failure Trap</h3>
+      <p>Most athletes struggle because they tie their identity to their performance, if they play badly, they believe they are bad. Instead, treat a mistake as data, not failure.</p>
+      <p><strong>The Emotional View:</strong> "I missed that pass, I'm letting the team down."<br><strong>The Data View:</strong> "That pass was too low and behind the runner, I need to put more air on the ball and lead the target."</p>
+    </div>
+
+    <div class="activity">
+      <div class="kicker">Do The Work</div>
+      <h4>Rewrite The Mistake</h4>
+      <p>Think of a real mistake from a recent game or practice. Write the Emotional View you actually had, then rewrite it as a Data View, specific and useful, like the example above.</p>
+      <textarea data-activity-key="m1-reframe" placeholder="My mistake was... The Data View is..."></textarea>
+      <div class="saved-note"></div>
+    </div>
+
+    <div class="quiz">
+      <h3>Quick Test</h3>
+      <p class="sub">Answer each question to check what stuck. Your module gets marked complete once you answer all of them.</p>
+      <div id="quiz1"></div>
+      <div class="quiz-result" id="quiz1-result"></div>
+    </div>
+
+    <div class="module-nav">
+      <a class="btn ghost" href="index.html">All Modules</a>
+      <a class="btn primary" href="module-2.html">Next, Module 2</a>
+    </div>
+
+  </div>
+</section>
+
+<script src="course.js"></script>
+<script>
+  CourseProgress.wireActivityTextareas();
+  CourseProgress.initQuiz('quiz1', [
+    {
+      q: "True or false: you should wait to feel confident until you see good results in a game.",
+      options: ["True", "False, confidence comes from preparation, not results"],
+      correct: 1
+    },
+    {
+      q: "The \"Flush\" technique is mainly used to help a player...",
+      options: ["Argue a referee's call", "Immediately let go of a mistake and move to the next play", "Avoid practicing a skill they are bad at"],
+      correct: 1
+    },
+    {
+      q: "Which is the \"Data View\" response to a missed pass?",
+      options: ["\"I'm a bad teammate.\"", "\"That pass was too low, I need to put more air under it.\""],
+      correct: 1
+    }
+  ], 'm1');
+</script>
+</body>
+</html>

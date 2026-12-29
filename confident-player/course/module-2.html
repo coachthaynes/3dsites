@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Module 2, Identity Before Skill</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../../assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="../../assets/img/logo.png" alt="Clay County Basketball Academy logo">
+      <span class="brand-text">
+        <span class="brand-name">The Unshakable Athlete</span>
+        <span class="brand-sub">Module 2 Of 5</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">All Modules</a>
+    </div>
+    <a class="btn ghost small" href="index.html">Exit Module</a>
+  </div>
+</nav>
+
+<div class="wrap" style="padding-top:40px;">
+  <span class="eyebrow">Module 2</span>
+  <h1 class="display" style="font-size:clamp(26px,4vw,38px);margin-top:10px;">Identity Before Skill</h1>
+  <p style="color:var(--dim);font-size:15px;line-height:1.7;max-width:70ch;">If your confidence is tied to points, your confidence rides a roller coaster. Real mental toughness comes from tying your identity to the things you fully control.</p>
+</div>
+
+<section style="padding-top:20px;">
+  <div class="wrap" style="max-width:800px;">
+
+    <div class="lesson">
+      <h3>Lesson 2.1, You Are Not Your Stats</h3>
+      <p>Instead of anchoring your value to points, anchor it to three pillars: <strong>Effort</strong>, did you sprint back every time. <strong>Decisions</strong>, did you make the right play regardless of whether it worked. <strong>Communication</strong>, were you the loudest person on the floor.</p>
+      <p>If you play a perfect game but the ball just does not go in the hoop, you should still walk off the court with a full Confidence Bucket.</p>
+    </div>
+
+    <div class="activity">
+      <div class="kicker">Do The Work</div>
+      <h4>The New Scoreboard</h4>
+      <p>Answer this: "How do I define a good game?" The amateur answer is "I scored 20 points and we won." The pro answer is something like "I was a defensive anchor, I communicated every screen, and I played with high intensity the whole game." Write your own pro answer.</p>
+      <textarea data-activity-key="m2-scoreboard" placeholder="My pro answer for what makes a good game is..."></textarea>
+      <div class="saved-note"></div>
+    </div>
+
+    <div class="lesson">
+      <h3>Lesson 2.2, Mistakes Are Information</h3>
+      <p>Fear of failure is really a fear of looking bad. Fearless players learn two to three times faster than hesitant players, because they try more things and generate more data points.</p>
+    </div>
+
+    <div class="activity">
+      <div class="kicker">Do The Work</div>
+      <h4>The 1 For 1 Audit</h4>
+      <p>After your next game or practice, find one real mistake and extract the data from it, the way the example does: Mistake, "I got beat off the dribble on the left side." Lesson, "My lead foot was too flat, I need to drop my hips and angle my stance."</p>
+      <textarea data-activity-key="m2-audit" placeholder="My mistake was... The lesson (information) is..."></textarea>
+      <div class="saved-note"></div>
+    </div>
+
+    <div class="lesson">
+      <h3>Lesson 2.3, Hustle Is A Confidence Habit</h3>
+      <p>Hustle is not running around randomly, it is a deliberate mental choice that builds momentum. To build a Hustle Identity, aim for three non stat actions a game: the floor dive for a loose ball, the hard closeout even when tired, and the box out seal.</p>
+    </div>
+
+    <div class="quiz">
+      <h3>Quick Test</h3>
+      <p class="sub">Answer each question to check what stuck. Your module gets marked complete once you answer all of them.</p>
+      <div id="quiz2"></div>
+      <div class="quiz-result" id="quiz2-result"></div>
+    </div>
+
+    <div class="module-nav">
+      <a class="btn ghost" href="module-1.html">Back, Module 1</a>
+      <a class="btn primary" href="module-3.html">Next, Module 3</a>
+    </div>
+
+  </div>
+</section>
+
+<script src="course.js"></script>
+<script>
+  CourseProgress.wireActivityTextareas();
+  CourseProgress.initQuiz('quiz2', [
+    {
+      q: "The three Identity Anchors are Effort, Decisions, and...",
+      options: ["Points", "Communication", "Wins"],
+      correct: 1
+    },
+    {
+      q: "True or false: fearless players learn faster because they try more things and collect more data.",
+      options: ["True", "False"],
+      correct: 0
+    },
+    {
+      q: "Hustle is best described as...",
+      options: ["Running around with lots of energy", "A deliberate mental choice that builds momentum"],
+      correct: 1
+    }
+  ], 'm2');
+</script>
+</body>
+</html>
