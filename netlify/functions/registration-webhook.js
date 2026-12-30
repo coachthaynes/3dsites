@@ -72,6 +72,7 @@ exports.handler = async (event) => {
         body: JSON.stringify({
           from: RESEND_FROM_EMAIL,
           to: email,
+          reply_to: "coachthaynes@gmail.com",
           subject: "You're registered for CCBA tryouts",
           html:
             "<p>Hey " + parentFirstName + ",</p>" +
