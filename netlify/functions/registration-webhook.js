@@ -31,6 +31,12 @@ exports.handler = async (event) => {
   }
 
   const playerName = data["Player Name"] || "";
+  const birthdate = data["Player Birthdate"] || "";
+  const gender = data["Player Gender"] || "";
+  const grade = data["Player Grade or Age"] || "";
+  const school = data["School Attended"] || "";
+  const shirtSize = data["Shirt Size"] || "";
+  const waiverAgreed = data["Waiver Agreed"] || "";
   const parentName = data["Parent Name"] || "";
   const parentFirstName = parentName.split(" ")[0] || "there";
   const email = data.Email || "";
@@ -40,6 +46,12 @@ exports.handler = async (event) => {
 
   const record = {
     playerName,
+    birthdate,
+    gender,
+    grade,
+    school,
+    shirtSize,
+    waiverAgreed,
     parentName,
     email,
     phone,

@@ -114,10 +114,16 @@
           <tr>
             <th>Submitted</th>
             <th>Player</th>
+            <th>Birthdate</th>
+            <th>Gender</th>
+            <th>Grade</th>
+            <th>School</th>
+            <th>Shirt</th>
             <th>Parent</th>
             <th>Email</th>
             <th>Phone</th>
             <th>Message</th>
+            <th>Waiver</th>
             <th>Confirmation Email</th>
           </tr>
         </thead>
@@ -166,13 +172,20 @@
     regs.forEach(function(r){
       var tr = document.createElement("tr");
       var sentLabel = r.emailSent ? '<span class="yes">Sent</span>' : '<span class="no">' + (r.emailError || "Not sent") + '</span>';
+      var waiverLabel = r.waiverAgreed ? '<span class="yes">Agreed</span>' : '<span class="no">No</span>';
       tr.innerHTML =
         "<td>" + new Date(r.submittedAt).toLocaleString() + "</td>" +
         "<td>" + (r.playerName || "") + "</td>" +
+        "<td>" + (r.birthdate || "") + "</td>" +
+        "<td>" + (r.gender || "") + "</td>" +
+        "<td>" + (r.grade || "") + "</td>" +
+        "<td>" + (r.school || "") + "</td>" +
+        "<td>" + (r.shirtSize || "") + "</td>" +
         "<td>" + (r.parentName || "") + "</td>" +
         "<td>" + (r.email || "") + "</td>" +
         "<td>" + (r.phone || "") + "</td>" +
         "<td>" + (r.message || "") + "</td>" +
+        "<td>" + waiverLabel + "</td>" +
         "<td>" + sentLabel + "</td>";
       body.appendChild(tr);
     });

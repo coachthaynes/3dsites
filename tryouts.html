@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register For Tryouts, Clay County Basketball Academy</title>
+<meta name="description" content="Register your player for Clay County Basketball Academy tryouts, Saturday, February 6, 2027. Boys and girls, elementary focus, Clay County, Florida.">
+<link rel="icon" href="assets/img/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0a0d0c;
+    --panel:#111815;
+    --panel-2:#152019;
+    --line:rgba(255,255,255,0.12);
+    --white:#FFFFFF;
+    --dim:rgba(255,255,255,0.7);
+    --mint:#6EE7C0;
+    --mint-deep:#3FBE96;
+    --mint-soft:rgba(110,231,192,0.14);
+    color-scheme: dark;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);
+    color:var(--white);
+    font-family:'Poppins',sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    padding-left:max(20px, env(safe-area-inset-left,0px));
+    padding-right:max(20px, env(safe-area-inset-right,0px));
+  }
+  img{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  .display{
+    font-family:'Anton',sans-serif;
+    font-weight:400;
+    letter-spacing:0.01em;
+    line-height:1.05;
+    text-wrap:balance;
+  }
+  .wrap{max-width:1120px;margin:0 auto;}
+  .eyebrow{
+    color:var(--mint);
+    font-weight:700;font-size:12.5px;letter-spacing:0.14em;text-transform:uppercase;
+  }
+
+  .progress{position:fixed;top:0;left:0;height:3px;width:0%;background:var(--mint);z-index:80;transition:width .08s linear;}
+
+  nav{
+    position:sticky;top:0;z-index:60;
+    margin:0 -20px;padding:0 20px;
+    background:rgba(10,13,12,0.86);
+    backdrop-filter:blur(10px);
+    -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    max-width:1120px;margin:0 auto;
+    display:flex;align-items:center;justify-content:space-between;
+    height:66px;gap:18px;
+  }
+  .brand{display:flex;align-items:center;gap:10px;}
+  .brand img{width:38px;height:38px;flex-shrink:0;}
+  .brand-text{display:flex;flex-direction:column;line-height:1.1;}
+  .brand-name{font-family:'Anton',sans-serif;font-size:16px;letter-spacing:0.02em;color:var(--white);}
+  .brand-sub{font-size:9.5px;letter-spacing:0.14em;text-transform:uppercase;color:var(--mint);margin-top:2px;}
+  .nav-links{display:flex;gap:24px;font-size:13.5px;font-weight:600;}
+  .nav-links a{color:var(--dim);transition:color .2s;white-space:nowrap;}
+  .nav-links a:hover,.nav-links a:focus-visible{color:var(--white);}
+  @media (max-width:760px){ .nav-links{display:none;} }
+
+  .btn{
+    display:inline-block;padding:13px 24px;font-weight:700;font-size:13.5px;
+    border-radius:999px;font-family:'Poppins',sans-serif;
+    border:2px solid transparent;transition:all .2s;white-space:nowrap;cursor:pointer;
+  }
+  .btn.primary{background:var(--mint);color:#06231a;box-shadow:0 8px 22px rgba(110,231,192,0.28);}
+  .btn.primary:hover{background:var(--mint-deep);transform:translateY(-1px);}
+  .btn.ghost{border-color:rgba(255,255,255,0.35);color:var(--white);}
+  .btn.ghost:hover{border-color:var(--mint);color:var(--mint);}
+  .btn.small{padding:10px 18px;font-size:12.5px;}
+
+  .page-hero{padding:56px 0 20px;}
+  .page-hero h1{font-size:clamp(28px,4vw,42px);color:var(--white);margin-top:12px;}
+  .page-hero p{margin:14px 0 0;font-size:15.5px;color:var(--dim);max-width:62ch;line-height:1.7;}
+  .hero-tags{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px;}
+  .tag{
+    border:1.5px solid var(--mint);color:var(--mint);border-radius:999px;
+    padding:7px 15px;font-size:11.5px;font-weight:700;letter-spacing:0.03em;
+  }
+
+  .countdown{display:flex;gap:14px;margin-top:24px;flex-wrap:wrap;}
+  .countdown-item{border:1px solid var(--line);background:rgba(10,13,12,0.55);border-radius:16px;padding:12px 16px;min-width:76px;text-align:center;}
+  .countdown-item .num{display:block;font-family:'Anton',sans-serif;font-size:28px;color:var(--mint);line-height:1;}
+  .countdown-item .lbl{display:block;font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--dim);margin-top:4px;}
+
+  section{padding:40px 0;position:relative;}
+  .section-head{margin-bottom:30px;max-width:64ch;}
+  .section-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+  .section-head .display{font-size:clamp(24px,3.4vw,34px);color:var(--white);margin-top:8px;}
+  .section-head p{color:var(--dim);margin-top:12px;font-size:15px;line-height:1.65;}
+
+  .signup-shell{
+    border:1px solid var(--line);background:var(--panel);border-radius:26px;padding:44px;max-width:760px;margin:10px auto 0;
+  }
+  .field-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  .field{margin-bottom:18px;}
+  .field label{display:block;font-size:13px;font-weight:600;color:var(--dim);margin-bottom:8px;}
+  .field input[type="text"],
+  .field input[type="email"],
+  .field input[type="tel"],
+  .field input[type="date"],
+  .field select,
+  .field textarea{
+    width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--line);
+    background:var(--bg);color:var(--white);font-family:'Poppins',sans-serif;font-size:14.5px;
+  }
+  .field textarea{resize:vertical;min-height:90px;}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--mint);outline-offset:1px;}
+  .hidden-field{position:absolute;left:-9999px;top:auto;}
+  .form-note{margin-top:18px;font-size:13px;color:var(--dim);}
+  .form-section-label{font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--mint);margin:26px 0 14px;}
+  .form-section-label:first-child{margin-top:0;}
+  .agreement{display:flex;gap:12px;align-items:flex-start;background:var(--panel-2);border:1px solid var(--line);border-radius:14px;padding:18px;margin:8px 0 22px;}
+  .agreement input{margin-top:3px;flex-shrink:0;width:18px;height:18px;accent-color:var(--mint);}
+  .agreement p{margin:0;font-size:13px;color:var(--dim);line-height:1.6;}
+  @media (max-width:640px){ .field-row{grid-template-columns:1fr;} .signup-shell{padding:28px;} }
+
+  footer{padding:56px 0 40px;border-top:1px solid var(--line);margin-top:30px;}
+  .footer-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;align-items:flex-start;margin-bottom:30px;}
+  .footer-brand{display:flex;align-items:center;gap:12px;}
+  .footer-brand img{width:42px;height:42px;}
+  .footer-tagline{max-width:36ch;color:var(--dim);font-size:14.5px;line-height:1.6;margin:0;}
+  .social-links{display:flex;gap:14px;}
+  .social-links a{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--dim);transition:all .2s;}
+  .social-links a:hover{border-color:var(--mint);color:var(--mint);}
+  .foot-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;color:var(--dim);font-size:12.5px;padding-top:24px;border-top:1px solid var(--line);margin-top:24px;}
+
+  :focus-visible{outline:2px solid var(--mint);outline-offset:2px;}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<nav>
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/img/logo.png" alt="Clay County Basketball Academy logo">
+      <span class="brand-text">
+        <span class="brand-name">Clay County Basketball Academy</span>
+        <span class="brand-sub">Youth Skills Program</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html#about">About</a>
+      <a href="index.html#who">Who It Is For</a>
+      <a href="index.html#season">The Season</a>
+      <a href="confident-player/index.html">Confident Player Project</a>
+    </div>
+    <a class="btn ghost small" href="index.html">Back To Home</a>
+  </div>
+</nav>
+
+<div class="wrap page-hero">
+  <div class="eyebrow">Tryout Registration</div>
+  <h1 class="display">Register Your Player For Tryouts</h1>
+  <p>Tryouts are Saturday, February 6, 2027. Location and exact start time will be announced as the date gets closer, doors open no earlier than 10am. Fill out the form below to reserve a spot, every roster spot for the Spring season is filled through this one tryout.</p>
+  <div class="hero-tags">
+    <span class="tag">Tryouts: Sat, Feb 6</span>
+    <span class="tag">Boys &amp; Girls, Elementary Focus</span>
+    <span class="tag">$550 Spring Season</span>
+  </div>
+  <div class="countdown" id="countdown" aria-live="polite">
+    <div class="countdown-item"><span class="num" id="cdDays">00</span><span class="lbl">Days</span></div>
+    <div class="countdown-item"><span class="num" id="cdHours">00</span><span class="lbl">Hours</span></div>
+    <div class="countdown-item"><span class="num" id="cdMinutes">00</span><span class="lbl">Minutes</span></div>
+    <div class="countdown-item"><span class="num" id="cdSeconds">00</span><span class="lbl">Seconds</span></div>
+  </div>
+</div>
+
+<section id="form">
+  <div class="wrap">
+    <form class="signup-shell" name="tryout-registration" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+      <input type="hidden" name="form-name" value="tryout-registration">
+      <p class="hidden-field">
+        <label>Leave this field blank <input name="bot-field"></label>
+      </p>
+
+      <div class="form-section-label">Player Information</div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="playerName">Player's Full Name</label>
+          <input type="text" id="playerName" name="Player Name" required>
+        </div>
+        <div class="field">
+          <label for="birthdate">Player's Birthdate</label>
+          <input type="date" id="birthdate" name="Player Birthdate" required>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="gender">Player's Gender</label>
+          <select id="gender" name="Player Gender" required>
+            <option value="" disabled selected>Select one</option>
+            <option value="Boy">Boy</option>
+            <option value="Girl">Girl</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="grade">Player's Grade or Age</label>
+          <input type="text" id="grade" name="Player Grade or Age" placeholder="e.g. 4th grade or age 9" required>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="school">School Attended</label>
+          <input type="text" id="school" name="School Attended" placeholder="e.g. Lakeside Elementary">
+        </div>
+        <div class="field">
+          <label for="shirtSize">Shirt Size</label>
+          <select id="shirtSize" name="Shirt Size" required>
+            <option value="" disabled selected>Select one</option>
+            <option value="Youth Small">Youth Small</option>
+            <option value="Youth Medium">Youth Medium</option>
+            <option value="Youth Large">Youth Large</option>
+            <option value="Adult Small">Adult Small</option>
+            <option value="Adult Medium">Adult Medium</option>
+            <option value="Adult Large">Adult Large</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-section-label">Parent Or Guardian Information</div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="parentName">Parent or Guardian Name</label>
+          <input type="text" id="parentName" name="Parent Name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="Email" required>
+        </div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="Phone" required>
+        </div>
+        <div class="field">
+          <label for="message">Anything you want us to know (optional)</label>
+          <input type="text" id="message" name="Message" placeholder="Allergies, medical notes, experience level, questions for us">
+        </div>
+      </div>
+
+      <div class="agreement">
+        <input type="checkbox" id="waiver" name="Waiver Agreed" value="Yes" required>
+        <p>I confirm I am this player's parent or legal guardian. I understand youth basketball carries a risk of injury, and I agree to let my player take part in CCBA tryouts and, if selected, the Spring season, at my own risk. I also agree that CCBA may use photos or video of my player from practices, games, or events for the program's website and social media, unless I tell Coach Tenise in writing that I do not want that.</p>
+      </div>
+
+      <button type="submit" class="btn primary" style="width:100%;text-align:center;">Reserve My Tryout Spot</button>
+      <p class="form-note">Your info goes straight to CCBA. Coach Tenise will text or email the confirmed time and location as the date gets closer, (904) 290-0261 or coachthaynes@gmail.com.</p>
+    </form>
+  </div>
+</section>
+
+<footer id="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/img/logo.png" alt="Clay County Basketball Academy logo">
+        <span class="brand-text">
+          <span class="brand-name" style="font-size:19px;">Clay County Basketball Academy</span>
+          <span class="brand-sub">Youth Skills Program</span>
+        </span>
+      </div>
+      <p class="footer-tagline">A seasonal skills program for elementary players in Clay County, boys and girls both, built to get them ready for what is next. Also check out <a href="confident-player/index.html" style="color:var(--mint);font-weight:600;">The Confident Player Project</a>, our handbook and mental toughness course for basketball families.</p>
+      <div class="social-links">
+        <a href="https://www.instagram.com/clay_county_basketball_academy/" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a href="https://www.facebook.com/claycountybasketballacademy" aria-label="Facebook" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 9h3V6h-3c-2 0-3.5 1.5-3.5 3.5V12H8v3h2.5v6H14v-6h2.5l.5-3H14V9.8c0-.5.3-.8.8-.8z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>&copy; <span id="copyYear">2027</span> Clay County Basketball Academy. All rights reserved.</div>
+      <div><a href="tel:+19042900261" style="color:var(--mint);font-weight:600;">(904) 290-0261</a> &middot; <a href="mailto:coachthaynes@gmail.com" style="color:var(--mint);font-weight:600;">coachthaynes@gmail.com</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+
+  var progress = document.getElementById('progress');
+  function onScroll(){
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    var pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    if(progress) progress.style.width = pct + '%';
+  }
+  document.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  var copyYearEl = document.getElementById('copyYear');
+  if(copyYearEl){ copyYearEl.textContent = String(new Date().getFullYear()); }
+
+  var tryoutDate = new Date('2027-02-06T00:00:00');
+  var cdDays = document.getElementById('cdDays');
+  var cdHours = document.getElementById('cdHours');
+  var cdMinutes = document.getElementById('cdMinutes');
+  var cdSeconds = document.getElementById('cdSeconds');
+  var countdownEl = document.getElementById('countdown');
+  function pad(n){ return n < 10 ? '0' + n : String(n); }
+  function updateCountdown(){
+    var diff = tryoutDate.getTime() - Date.now();
+    if(diff <= 0){
+      if(countdownEl){ countdownEl.innerHTML = '<div class="countdown-item" style="min-width:auto;padding:12px 20px;"><span class="lbl" style="font-size:13px;">Tryout day is here</span></div>'; }
+      return;
+    }
+    var totalSeconds = Math.floor(diff / 1000);
+    var days = Math.floor(totalSeconds / 86400);
+    var hours = Math.floor((totalSeconds % 86400) / 3600);
+    var minutes = Math.floor((totalSeconds % 3600) / 60);
+    var seconds = totalSeconds % 60;
+    if(cdDays) cdDays.textContent = pad(days);
+    if(cdHours) cdHours.textContent = pad(hours);
+    if(cdMinutes) cdMinutes.textContent = pad(minutes);
+    if(cdSeconds) cdSeconds.textContent = pad(seconds);
+  }
+  if(cdDays){
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  }
+})();
+</script>
+
+</body>
+</html>
